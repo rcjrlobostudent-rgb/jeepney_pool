@@ -21,3 +21,6 @@ Bootcamp Phase 1 MVP.
 ```bash
 soroban contract build
 cargo test
+
+#Proof
+![alt text](Screenshot.png)
